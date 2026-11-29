@@ -10,7 +10,6 @@ permalink: /publications/
   
 * D. Pasadakis, R. S. Steiner, P. A. Papp, T. Böhnlein, A.-J. Yzelman. "Symmetry-breaking symmetry in directed spectral partitioning," September 2025, [arXiv link](https://arxiv.org/abs/2508.16173) [code](https://github.com/Algebraic-Programming/SpectralTopSort).
 
-
 ## Journal articles
 
 * D. V. Rodriguez, S. Omlin, D. Pasadakis, and O. Schenk, "Generating Architecture-Agnostic Performance Tests
@@ -18,13 +17,15 @@ from Functional Unit Tests", ACM Transactions on Modeling and Performance Evalua
 
 * A. Eftekhari, L. Gaedke-Merzhäuser, D. Pasadakis, M. Bollhöfer, S. Scheidegger, and O. Schenk, "Algorithm 1042: Sparse Precision Matrix Estimation With SQUIC," ACM Transactions of Mathematical Software, March 2024, [doi: 10.1145/3650108](https://doi.org/10.1145/3650108), [code](https://www.gitlab.ci.inf.usi.ch/SQUIC).
 
-* D. Pasadakis, M. Bollhöfer, and O. Schenk, "Sparse quadratic approximation for graph learning," IEEE Transactions on Pattern Analysis and Machine Intelligence, vol. 45, no. 9, pp. 11256-11269, 1 Sept. 2023, [doi: 10.1109/TPAMI.2023.3263969](https://doi.org/10.1109/TPAMI.2023.3263969) and [TechRxiv link](https://www.techrxiv.org/doi/full/10.36227/techrxiv.19635990.v1). 
+* D. Pasadakis, M. Bollhöfer, and O. Schenk, "Sparse quadratic approximation for graph learning," IEEE Transactions on Pattern Analysis and Machine Intelligence, vol. 45, no. 9, pp. 11256-11269, 1 Sept. 2023, [doi: 10.1109/TPAMI.2023.3263969](https://doi.org/10.1109/TPAMI.2023.3263969) and [TechRxiv link](https://www.techrxiv.org/doi/full/10.36227/techrxiv.19635990.v1).
 
-* D. Pasadakis, C.L. Alappat, O. Schenk, and G. Wellein, "Multiway p-spectral graph cuts on Grassmann manifolds," Machine Learning 111, 791–829, 2022, [doi: 10.1007/s10994-021-06108-1](https://doi.org/10.1007/s10994-021-06108-1), [code](https://github.com/DmsPas/Multiway-p-spectral-clustering). 
+* D. Pasadakis, C.L. Alappat, O. Schenk, and G. Wellein, "Multiway p-spectral graph cuts on Grassmann manifolds," Machine Learning 111, 791–829, 2022, [doi: 10.1007/s10994-021-06108-1](https://doi.org/10.1007/s10994-021-06108-1), [code](https://github.com/DmsPas/Multiway-p-spectral-clustering).
 
-* A. Eftekhari, D. Pasadakis, M. Bollhöfer, S. Scheidegger, and O. Schenk, "Block-enhanced precision matrix estimation for large-scale datasets," Journal of Computational Science, Volume 53, 2021, [doi: 10.1016/j.jocs.2021.101389](https://doi.org/10.1016/j.jocs.2021.101389). 
+* A. Eftekhari, D. Pasadakis, M. Bollhöfer, S. Scheidegger, and O. Schenk, "Block-enhanced precision matrix estimation for large-scale datasets," Journal of Computational Science, Volume 53, 2021, [doi: 10.1016/j.jocs.2021.101389](https://doi.org/10.1016/j.jocs.2021.101389).
 
 ## Conference papers
+
+* L. Migliari, D. Pasadakis, and O. Schenk, ``Topology-Aware Sparse Factorization for Multi-Socket NUMA Architectures,'' in SC26-W: Workshops of the International Conference for High Performance Computing, Networking, Storage and Analysis, 2026, pp. 2184-2193, [doi: 10.1109/SCW72768.2026.00253](https://doi.ieeecomputersociety.org/10.1109/SCW72768.2026.00253).
 
 * D. Pasadakis, R. S. Steiner, P. A. Papp, T. Böhnlein, and A.-J. N. Yzelman, ``Brief Announcement: Direction-Incentivized Spectral Partitioning for Acyclic Graphs,'' in Proceedings of the 38th ACM Symposium on Parallelism in Algorithms and Architectures (SPAA), 2024, pp. 482-485, [doi: 10.1145/3816782.3819184](https://doi.org/10.1145/3816782.3819184).
 
