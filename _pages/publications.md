@@ -27,7 +27,7 @@ from Functional Unit Tests", ACM Transactions on Modeling and Performance Evalua
 
 * L. Migliari, D. Pasadakis, and O. Schenk, ``Topology-Aware Sparse Factorization for Multi-Socket NUMA Architectures,'' in SC26-W: Workshops of the International Conference for High Performance Computing, Networking, Storage and Analysis, 2026, pp. 2184-2193, [doi: 10.1109/SCW72768.2026.00253](https://doi.ieeecomputersociety.org/10.1109/SCW72768.2026.00253).
 
-* D. Pasadakis, R. S. Steiner, P. A. Papp, T. Böhnlein, and A.-J. N. Yzelman, ``Brief Announcement: Direction-Incentivized Spectral Partitioning for Acyclic Graphs,'' in Proceedings of the 38th ACM Symposium on Parallelism in Algorithms and Architectures (SPAA), 2024, pp. 482-485, [doi: 10.1145/3816782.3819184](https://doi.org/10.1145/3816782.3819184).
+* D. Pasadakis, R. S. Steiner, P. A. Papp, T. Böhnlein, and A.-J. N. Yzelman, ``Brief Announcement: Direction-Incentivized Spectral Partitioning for Acyclic Graphs,'' in Proceedings of the 38th ACM Symposium on Parallelism in Algorithms and Architectures (SPAA), 2026, pp. 482-485, [doi: 10.1145/3816782.3819184](https://doi.org/10.1145/3816782.3819184).
 
 * M. Lechekhab, D. Pasadakis, R. Käppeli, A. Eftekhari, and O. Schenk, “GraphLab.jl: A Julia Framework for Graph Partitioning,” Proceedings of the JuliaCon Conferences, vol. 8, no. 85, 2024, p. 196,
 [doi: 10.21105/jcon.00196](https://doi.org/10.21105/jcon.00196), [code](https://github.com/lechekhabm/GraphLab.jl).
