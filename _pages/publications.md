@@ -10,7 +10,7 @@ permalink: /publications/
 
 ## Journal articles
 
-* C. Kodsi and D. Pasadakis. "Nonlinear Modified PageRank Problem for Local Graph Partitioning," Numerical Linear Algebra with Applications 2027, accepted, in press, [arXiv link](https://arxiv.org/abs/2409.01834) [code](https://github.com/DmsPas/Nonlinear_modified_PageRank).
+* C. Kodsi and D. Pasadakis. "Nonlinear PageRank Problem for Local Graph Partitioning," Numerical Linear Algebra with Applications 2027, accepted, in press, [arXiv link](https://arxiv.org/abs/2409.01834) [code](https://github.com/DmsPas/Nonlinear_modified_PageRank).
 
 * D. V. Rodriguez, S. Omlin, D. Pasadakis, and O. Schenk, "Generating Architecture-Agnostic Performance Tests
 from Functional Unit Tests", ACM Transactions on Modeling and Performance Evaluation of Computing Systems, 11, 1–2, Article 16, 2026, [doi: 10.1145/3801098](https://doi.org/10.1145/3801098), [code](https://github.com/JuliaPerf/PerfTest.jl).
