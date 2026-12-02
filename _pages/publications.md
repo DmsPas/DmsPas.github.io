@@ -5,12 +5,12 @@ permalink: /publications/
 <!-- You can also find my articles on [my scholar profile](https://scholar.google.com/citations?user=X8lZFUEAAAAJ&hl=en). -->
 
 ## Preprints
-
-* C. Kodsi and D. Pasadakis. "Nonlinear Modified PageRank Problem for Local Graph Partitioning," September 2025, [arXiv link](https://arxiv.org/abs/2409.01834) [code](https://github.com/DmsPas/Nonlinear_modified_PageRank).
   
 * D. Pasadakis, R. S. Steiner, P. A. Papp, T. Böhnlein, A.-J. Yzelman. "Symmetry-breaking symmetry in directed spectral partitioning," September 2025, [arXiv link](https://arxiv.org/abs/2508.16173) [code](https://github.com/Algebraic-Programming/SpectralTopSort).
 
 ## Journal articles
+
+* C. Kodsi and D. Pasadakis. "Nonlinear Modified PageRank Problem for Local Graph Partitioning," Numerical Linear Algebra with Applications 2027, accepted, in press, [arXiv link](https://arxiv.org/abs/2409.01834) [code](https://github.com/DmsPas/Nonlinear_modified_PageRank).
 
 * D. V. Rodriguez, S. Omlin, D. Pasadakis, and O. Schenk, "Generating Architecture-Agnostic Performance Tests
 from Functional Unit Tests", ACM Transactions on Modeling and Performance Evaluation of Computing Systems, 11, 1–2, Article 16, 2026, [doi: 10.1145/3801098](https://doi.org/10.1145/3801098), [code](https://github.com/JuliaPerf/PerfTest.jl).
